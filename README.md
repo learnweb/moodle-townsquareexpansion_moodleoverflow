@@ -1,46 +1,14 @@
-# moodle-townsquareexpansion_moodleoverflow
+# This plugin is no longer maintained
 
-A moodle subplugin that expands the functionality of the townsquare block. Documentation of the subplugin: https://github.com/learnweb/moodle-townsquareexpansion_moodleoverflow
+This plugin is **deprecated** and should not be used anymore.
 
-## Description
+Since [Town Square v5.3-r1](https://github.com/learnweb/moodle-block_townsquare/releases/tag/v5.3-r1), other plugins
+show their posts and deadlines in Town Square through a Moodle hook. This plugin and its subplugins are not needed
+anymore. Moodleoverflow shows its posts in Town Square by itself since
+[moodleoverflow vX.Y](https://github.com/learnweb/moodle-mod_moodleoverflow/releases).
 
-The townsquare block is a Moodle block plugin that shows notifications from different plugins to the user. As Townsquare only 
-supports Moodle core plugins, this subplugin extends the functionality by managing notifications from the moodleoverflow activity
-and making them available for the townsquare block.
+**If you have it installed:** update Town Square and Moodleoverflow, then uninstall this plugin in
+_Site administration > Plugins > Plugins overview_. Nothing breaks if it stays installed, it is simply not used anymore.
 
-Documentation of the moodleoverflow activity plugin: https://github.com/learnweb/moodle-mod_moodleoverflow
-
-## Important information:
-To install this subplugin, your Moodle system needs to have the townsquare block and the townsquaresupport local plugin
-installed.
-
-Documentation of the townsquare block: https://github.com/learnweb/moodle-block_townsquare
-Documentation of the townsquaresupport local plugin: https://github.com/learnweb/moodle-local_townsquaresupport
-
-After installing both plugins, you can install this subplugin.
-
-## Installation:
-Installing via uploaded ZIP file
-Log in to your Moodle site as an admin and go to Site administration > Plugins > Install plugins.
-Upload the ZIP file with the plugin code. You should only be prompted to add extra details if your plugin type is not automatically detected.
-Check the plugin validation report and finish the installation.
-Installing manually
-The plugin can be also installed by putting the contents of this directory to
-
-`{your/moodle/dirroot}/local/townsquaresupport/townsquareexpansion/moodleoverflow`
-
-Afterwards, log in to your Moodle site as an admin and go to Site administration > Notifications to complete the installation.
-
-Alternatively, you can run
-
-$ php admin/cli/upgrade.php
-to complete the installation from the command line.
-
-License
-2024 Tamaro Walter
-
-This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.
-
-This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.
-
-You should have received a copy of the GNU General Public License along with this program. If not, see https://www.gnu.org/licenses/.
+**If you develop a plugin:** see the [developer documentation](https://github.com/learnweb/moodle-block_townsquare/wiki)
+of Town Square to show your plugin's content with the hook.
